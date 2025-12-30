@@ -1,0 +1,31 @@
+{
+  "workOrders": [
+    {
+      "id": 1,
+      "orderId": "WO-001",
+      "description": "Engine Maintenance",
+      "status": "active",
+      "priority": "high",
+      "dueDate": "2025-02-15",
+      "createdAt": "2025-01-05T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "orderId": "WO-002",
+      "description": "Hull Inspection",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2025-02-20",
+      "createdAt": "2025-01-06T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "orderId": "WO-003",
+      "description": "Electrical System Check",
+      "status": "completed",
+      "priority": "low",
+      "dueDate": "2025-02-10",
+      "createdAt": "2025-01-07T10:00:00Z"
+    }
+  ]
+}

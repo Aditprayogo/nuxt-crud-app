@@ -1,0 +1,44 @@
+{
+  "checklists": [
+    {
+      "id": 1,
+      "name": "Monthly Inspection",
+      "status": "In Progress",
+      "completed": 3,
+      "items": [
+        { "id": 1, "label": "Check engine oil level", "completed": true },
+        { "id": 2, "label": "Inspect hull condition", "completed": true },
+        { "id": 3, "label": "Review safety equipment", "completed": true },
+        { "id": 4, "label": "Test emergency systems", "completed": false }
+      ],
+      "createdAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Pre-Departure Check",
+      "status": "Completed",
+      "completed": 5,
+      "items": [
+        { "id": 1, "label": "Fuel tank inspection", "completed": true },
+        { "id": 2, "label": "Crew briefing completed", "completed": true },
+        { "id": 3, "label": "Navigation systems check", "completed": true },
+        { "id": 4, "label": "Weather forecast review", "completed": true },
+        { "id": 5, "label": "Cargo securing verification", "completed": true }
+      ],
+      "createdAt": "2025-01-02T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Annual Maintenance",
+      "status": "Pending",
+      "completed": 1,
+      "items": [
+        { "id": 1, "label": "Hull painting", "completed": true },
+        { "id": 2, "label": "Propeller inspection", "completed": false },
+        { "id": 3, "label": "Electrical wiring upgrade", "completed": false },
+        { "id": 4, "label": "Plumbing system overhaul", "completed": false }
+      ],
+      "createdAt": "2025-01-03T10:00:00Z"
+    }
+  ]
+}

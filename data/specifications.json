@@ -1,0 +1,36 @@
+{
+  "specifications": [
+    {
+      "id": 1,
+      "name": "Specification Group 1",
+      "vessel": "Vessel A",
+      "groupNo": "G-001",
+      "sortOrder": 1,
+      "createdAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Specification Group 2",
+      "vessel": "Vessel B",
+      "groupNo": "G-002",
+      "sortOrder": 2,
+      "createdAt": "2025-01-02T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Specification Group 3",
+      "vessel": "Vessel C",
+      "groupNo": "G-003",
+      "sortOrder": 3,
+      "createdAt": "2025-01-03T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Group 1",
+      "vessel": "Test",
+      "groupNo": "Test",
+      "sortOrder": 1,
+      "createdAt": "2025-12-30T09:18:37.532Z"
+    }
+  ]
+}
